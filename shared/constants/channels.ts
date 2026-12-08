@@ -1,0 +1,96 @@
+export const IPC_CHANNELS = {
+  APP_GET_INFO: 'app:get-info',
+  APP_OPEN_FILE: 'app:open-file',
+  APP_CONSUME_PENDING_FILE: 'app:consume-pending-file',
+  WINDOW_MINIMIZE: 'window:minimize',
+  WINDOW_MAXIMIZE_TOGGLE: 'window:maximize-toggle',
+  WINDOW_SET_FULLSCREEN: 'window:set-fullscreen',
+  WINDOW_SET_ALWAYS_ON_TOP: 'window:set-always-on-top',
+  WINDOW_CLOSE: 'window:close',
+  WINDOW_GET_STATE: 'window:get-state',
+  WINDOW_STATE_CHANGED: 'window:state-changed',
+  DIALOG_OPEN_MEDIA: 'dialog:open-media',
+  DIALOG_OPEN_FOLDER: 'dialog:open-folder',
+  DIALOG_OPEN_SUBTITLE: 'dialog:open-subtitle',
+  MEDIA_VALIDATE_PATHS: 'media:validate-paths',
+
+  PLAYER_LOAD_FILE: 'player:load-file',
+  PLAYER_PLAY: 'player:play',
+  PLAYER_PAUSE: 'player:pause',
+  PLAYER_TOGGLE_PAUSE: 'player:toggle-pause',
+  PLAYER_STOP: 'player:stop',
+  PLAYER_SEEK: 'player:seek',
+  PLAYER_SET_VOLUME: 'player:set-volume',
+  PLAYER_SET_MUTED: 'player:set-muted',
+  PLAYER_SET_SPEED: 'player:set-speed',
+  PLAYER_SET_AUDIO_TRACK: 'player:set-audio-track',
+  PLAYER_SET_SUBTITLE_TRACK: 'player:set-subtitle-track',
+  PLAYER_ADD_EXTERNAL_SUBTITLE: 'player:add-external-subtitle',
+  PLAYER_CAPTURE_SCREENSHOT: 'player:capture-screenshot',
+  PLAYER_SET_VIEWPORT: 'player:set-viewport',
+  PLAYER_SET_ASPECT_RATIO: 'player:set-aspect-ratio',
+  PLAYER_SET_ROTATION: 'player:set-rotation',
+  PLAYER_SET_ZOOM: 'player:set-zoom',
+  PLAYER_SET_EQUALIZER: 'player:set-equalizer',
+  PLAYER_SET_AUDIO_DELAY: 'player:set-audio-delay',
+  PLAYER_SET_SUBTITLE_DELAY: 'player:set-subtitle-delay',
+  PLAYER_SET_LOOP_FILE: 'player:set-loop-file',
+  PLAYER_FRAME_STEP: 'player:frame-step',
+  PLAYER_GET_MEDIA_INFO: 'player:get-media-info',
+  PLAYER_GET_SNAPSHOT: 'player:get-snapshot',
+  PLAYER_STATE_CHANGED: 'player:state-changed',
+  PLAYER_POSITION: 'player:position',
+  PLAYER_END_FILE: 'player:end-file',
+  PLAYER_RESUME_INFO: 'player:resume-info',
+
+  LIBRARY_GET_HOME: 'library:get-home',
+  LIBRARY_LIST_VIDEOS: 'library:list-videos',
+  LIBRARY_IMPORT_FILES: 'library:import-files',
+  LIBRARY_IMPORT_FOLDER: 'library:import-folder',
+  LIBRARY_REMOVE_VIDEO: 'library:remove-video',
+  LIBRARY_RESET_PROGRESS: 'library:reset-progress',
+  LIBRARY_UPDATED: 'library:updated',
+
+  HISTORY_LIST: 'history:list',
+  HISTORY_DELETE: 'history:delete',
+  HISTORY_CLEAR: 'history:clear',
+
+  PLAYLIST_LIST: 'playlist:list',
+  PLAYLIST_CREATE: 'playlist:create',
+  PLAYLIST_RENAME: 'playlist:rename',
+  PLAYLIST_DELETE: 'playlist:delete',
+  PLAYLIST_GET_ITEMS: 'playlist:get-items',
+  PLAYLIST_ADD_ITEM: 'playlist:add-item',
+  PLAYLIST_REMOVE_ITEM: 'playlist:remove-item',
+  PLAYLIST_REORDER_ITEMS: 'playlist:reorder-items',
+
+  SETTINGS_GET: 'settings:get',
+  SETTINGS_UPDATE: 'settings:update',
+} as const;
+
+export const SUPPORTED_VIDEO_EXTENSIONS = [
+  '.mp4',
+  '.mkv',
+  '.avi',
+  '.mov',
+  '.wmv',
+  '.flv',
+  '.webm',
+  '.mpeg',
+  '.mpg',
+] as const;
+
+export const SUPPORTED_AUDIO_EXTENSIONS = [
+  '.mp3',
+  '.wav',
+  '.flac',
+  '.aac',
+  '.ogg',
+] as const;
+
+export const SUPPORTED_SUBTITLE_EXTENSIONS = ['.srt', '.ass', '.ssa', '.vtt', '.sub'] as const;
+
+export const SUPPORTED_MEDIA_EXTENSIONS = [
+  ...SUPPORTED_VIDEO_EXTENSIONS,
+  ...SUPPORTED_AUDIO_EXTENSIONS,
+] as const;

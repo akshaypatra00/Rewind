@@ -1,0 +1,10 @@
+node_modules/
+dist-electron/
+dist-renderer/
+release/
+resources/bin/mpv.exe
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+Thumbs.db

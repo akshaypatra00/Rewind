@@ -1,0 +1,71 @@
+appId: com.rewind.mediaplayer
+productName: Rewind
+copyright: Copyright © 2026 Rewind
+
+directories:
+  output: release
+  buildResources: resources
+
+files:
+  - dist-electron/**/*
+  - dist-renderer/**/*
+  - package.json
+
+extraResources:
+  - from: resources/bin
+    to: bin
+    filter:
+      - '**/*'
+  - from: resources/icon.ico
+    to: icon.ico
+
+asar: true
+
+fileAssociations:
+  - ext:
+      - mp4
+      - mkv
+      - avi
+      - mov
+      - wmv
+      - flv
+      - webm
+      - mpeg
+      - mpg
+    name: Video File
+    description: Rewind Video Media
+    role: Viewer
+    icon: resources/icon.ico
+  - ext:
+      - mp3
+      - wav
+      - flac
+      - aac
+      - ogg
+    name: Audio File
+    description: Rewind Audio Media
+    role: Viewer
+    icon: resources/icon.ico
+
+win:
+  icon: resources/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Rewind
+  deleteAppDataOnUninstall: false
+  artifactName: Rewind-Setup-x64.${ext}
+
+portable:
+  artifactName: Rewind-Portable-x64.${ext}
